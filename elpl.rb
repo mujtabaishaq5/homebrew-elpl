@@ -2,7 +2,7 @@ class Elpl < Formula
   desc "ELPL programming language compiler"
   homepage "https://github.com/mujtabaishaq5/ELPL-Official/"
   url "https://github.com/mujtabaishaq5/homebrew-elpl/releases/download/programminglanguage/elpl-compiler-v7.9.9-17.zip"
-  sha256 "dd9ef3b7cff9af07f35aa1610b9f2e6a2a86c00e643ed2f53cff36f8fa9e557f"
+  sha256 "7230254b8b862b5271e7d1973a697dc76888628aa1812e3546c7564fc2484f43"
   license "MIT"
 
   def install
